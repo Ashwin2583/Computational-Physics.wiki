@@ -4,7 +4,7 @@ This collection showcase physics problems solved using numerical methods. The go
 
 ----
 ## 📚Contents
-
+1. [Bisection Method](Bisection-Method)
 ## 🎯Purpose of this Wiki
 This Wiki aims to:
 * Provide mathematical derivations and physical background for each problem.

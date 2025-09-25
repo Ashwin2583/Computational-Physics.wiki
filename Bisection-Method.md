@@ -17,7 +17,7 @@ Note: In order to check step 5 correctly compare the absolute function value of 
 
 ## 🧑‍💻Implementation
 The link to the code. This program uses very basic python codes. <br>
-➡️ **[Bisection Method](Mathematical-Physics/Root-Finding-Algorithm/bisection.py)**
+➡️ **[Bisection Method](https://github.com/Ashwin2583/Computational-Physics/blob/master/Mathematical-Physics/Root-Finding-Algorithm/bisection.py)**
 
 ## 📊Results
 ### 📥Inputs
